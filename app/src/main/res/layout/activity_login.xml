@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".LoginActivity">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/img_cardview"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="50dp"
+        app:cardCornerRadius="50dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@+id/app_logo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/egnosis1">
+        </ImageView>
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:id="@+id/title_app"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:text="Welcome back, Egnosian!"
+        android:fontFamily="@font/nunito"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:textAppearance="?attr/textAppearanceHeadline3"
+        app:layout_constraintTop_toBottomOf="@id/img_cardview"
+        app:layout_constraintBottom_toTopOf="@id/login_card"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+    </TextView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/login_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="5dp"
+        android:elevation="10dp"
+        android:backgroundTint="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/title_app"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:id="@+id/email_portion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="30dp"
+                android:text="Enter CCA email: "
+                android:fontFamily="@font/lato"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+            </TextView>
+            <EditText
+                android:id="@+id/loginEmail"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:paddingStart="10dp"
+                android:background="@drawable/rounded_corners"
+                android:hint="jdcruz-23-xxxx@cca.edu.ph"
+                android:fontFamily="@font/lato"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="italic"
+                android:textAlignment="viewStart"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#80A0A0A0"
+                app:layout_constraintTop_toBottomOf="@id/email_portion"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:ignore="RtlSymmetry">
+            </EditText>
+            <TextView
+                android:id="@+id/password_portion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="30dp"
+                android:text="Enter password: "
+                android:fontFamily="@font/lato"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                app:layout_constraintTop_toBottomOf="@id/loginEmail"
+                app:layout_constraintStart_toStartOf="parent">
+            </TextView>
+            <EditText
+                android:id="@+id/registerPassword"
+                android:layout_width="230dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="20dp"
+                android:paddingStart="10dp"
+                android:background="@drawable/password_rounded_corners"
+                android:hint="********"
+                android:textSize="20sp"
+                android:fontFamily="@font/lato"
+                android:textColor="@color/black"
+                android:textColorHint="#80A0A0A0"
+                android:textAlignment="viewStart"
+                android:textStyle="italic"
+                android:inputType="textPassword"
+                android:autofillHints="password"
+                tools:ignore="RtlSymmetry"
+                app:layout_constraintTop_toBottomOf="@id/password_portion"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/show_password">
+            </EditText>
+            <TextView
+                android:id="@+id/show_password"
+                android:layout_width="60dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:text="Show"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:background="@drawable/show_password_rounded_corners"
+                app:layout_constraintTop_toBottomOf="@id/password_portion"
+                app:layout_constraintStart_toEndOf="@id/registerPassword"
+                app:layout_constraintEnd_toEndOf="parent">
+
+            </TextView>
+            <TextView
+                android:id="@+id/forgot_password_prompt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="20dp"
+                android:text="Forgot password?"
+                android:fontFamily="@font/lato"
+                android:textColor="@color/main_blue"
+                android:textSize="12sp"
+                app:layout_constraintTop_toBottomOf="@id/registerPassword"
+                app:layout_constraintEnd_toEndOf="parent">
+
+            </TextView>
+
+            <Button
+                android:id="@+id/login_button"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:text="Login"
+                android:fontFamily="@font/nunito"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:backgroundTint="@color/secondary_blue"
+                app:layout_constraintTop_toBottomOf="@id/forgot_password_prompt"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+            </Button>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:id="@+id/signup_prompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Don't have an account yet? Signup here."
+        android:fontFamily="@font/lato"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/login_card"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+    </TextView>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

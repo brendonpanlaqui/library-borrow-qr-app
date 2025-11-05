@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/library_catalog"
+        android:icon="@drawable/book_open_svgrepo_com"
+        android:title="Catalog"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/my_bookshelf"
+        android:icon="@drawable/bookshelf_with_fout_books_svgrepo_com"
+        android:title="My Bookshelf"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/profile"
+        android:title="Profile"
+        app:showAsAction="ifRoom"/>
+
+
+</menu>

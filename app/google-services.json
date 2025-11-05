@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73227149340",
+    "project_id": "egnosis-database",
+    "storage_bucket": "egnosis-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73227149340:android:c7ba0d7850020f8ef57fd9",
+        "android_client_info": {
+          "package_name": "com.example.egnosis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbdka7B9BUF-ejBFuKw_f_ehnIvqhtr98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
